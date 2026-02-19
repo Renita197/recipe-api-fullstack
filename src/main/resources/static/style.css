@@ -1,0 +1,70 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+th {
+    background: #333;
+    color: white;
+}
+
+tr:hover {
+    background: #f2f2f2;
+    cursor: pointer;
+}
+
+.search-container input {
+    padding: 5px;
+    margin: 5px;
+}
+
+button {
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+.pagination {
+    margin-top: 15px;
+}
+
+/* Drawer */
+.drawer {
+    position: fixed;
+    right: -400px;
+    top: 0;
+    width: 400px;
+    height: 100%;
+    background: #f4f4f4;
+    box-shadow: -2px 0 5px rgba(0,0,0,0.5);
+    transition: 0.3s;
+    overflow-y: auto;
+}
+
+.drawer-content {
+    padding: 20px;
+}
+
+.drawer.open {
+    right: 0;
+}
+
+.close {
+    float: right;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.nutrients td {
+    border: 1px solid #ccc;
+}

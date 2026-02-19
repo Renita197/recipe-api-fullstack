@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+    <title>Recipe App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Recipe Dashboard</h1>
+
+<!-- 🔎 Search Section -->
+<div class="search-container">
+    <input type="text" id="title" placeholder="Search Title">
+    <input type="text" id="cuisine" placeholder="Cuisine">
+    <input type="number" id="calories" placeholder="Calories <=">
+    <input type="number" id="rating" step="0.1" placeholder="Rating >=">
+    <button onclick="searchRecipes()">Search</button>
+</div>
+
+<!-- 📄 Table -->
+<table id="recipeTable">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Cuisine</th>
+            <th>Rating</th>
+            <th>Total Time</th>
+            <th>Serves</th>
+        </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<!-- Pagination -->
+<div class="pagination">
+    <button onclick="prevPage()">Prev</button>
+    <span id="pageInfo"></span>
+    <button onclick="nextPage()">Next</button>
+</div>
+
+<!-- 📌 Drawer -->
+<div id="drawer" class="drawer">
+    <div class="drawer-content">
+        <span class="close" onclick="closeDrawer()">&times;</span>
+        <h2 id="drawerTitle"></h2>
+        <p><b>Description:</b> <span id="drawerDesc"></span></p>
+        <p><b>Prep Time:</b> <span id="drawerPrep"></span></p>
+        <p><b>Cook Time:</b> <span id="drawerCook"></span></p>
+
+        <h3>Nutrients</h3>
+        <table class="nutrients">
+            <tbody id="nutrientsTable"></tbody>
+        </table>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
